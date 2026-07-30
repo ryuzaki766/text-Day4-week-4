@@ -1,0 +1,97 @@
+.kartu-produk {
+  position: absolute;
+  width: 260px;
+  padding: 16px;
+  background-color: #fdf6ec;
+  border: 1px solid #e5d9c3;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.label-sale {
+  position: relative;
+  background-color: white;
+  color: tomato;
+  bottom: 128px;
+  left: 150px;
+  right: 1px;
+
+  background-color: #e74c3c;
+  color: #fff;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 4px 14px;
+  border-radius: 4px 0 0 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.baju-koko {
+  position: relative;
+  width: 200px;
+  padding: 16px;
+
+  left: 10px;
+}
+
+.tombol-wa {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background-color: rgb(103, 250, 12);
+  color: black;
+  padding: 12px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px rgba(red, green, blue, alpha);
+  z-index: 100;
+}
+
+.tumpukan {
+  position: relative;
+  height: 150px;
+  margin: 40px;
+  top: 50px;
+}
+
+.kartu {
+  position: absolute;
+  width: 120px;
+  height: 80px;
+  padding: 8px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: azure;
+}
+
+.kartu-merah {
+  background-color: red;
+  left: 12px;
+  top: 10px;
+  z-index: 1;
+}
+
+.kartu-biru {
+  background-color: navy;
+  left: 20px;
+  top: 40px;
+  z-index: 2;
+}
+
+.kartu-hijau {
+  background-color: green;
+  left: 30px;
+  top: 70px;
+  z-index: 3;
+}
+
+.konten-panjang {
+  width: 100%;
+  max-width: 500px;
+  height: 150px;
+  padding: 14px;
+  background-color: #fff8dc;
+  border: 1px solid #e0d090;
+  border-radius: 6px;
+  overflow: auto;
+}
